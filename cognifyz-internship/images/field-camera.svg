@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#faf6ed"/>
+  <!-- Vintage Rangefinder Camera Sketch -->
+  <rect x="55" y="56" width="210" height="114" rx="10" fill="#e7dcc7" stroke="#221d18" stroke-width="2.5"/>
+  <rect x="55" y="56" width="210" height="30" rx="6" fill="#cfc1a7" stroke="#221d18" stroke-width="2.5"/>
+  <!-- Shutter & Dials -->
+  <rect x="82" y="42" width="26" height="14" rx="2" fill="#9e7b3b" stroke="#221d18" stroke-width="2"/>
+  <rect x="206" y="40" width="32" height="16" rx="2" fill="#9e7b3b" stroke="#221d18" stroke-width="2"/>
+  <!-- Viewfinder -->
+  <rect x="208" y="64" width="30" height="16" rx="2" fill="#2b4154" stroke="#221d18" stroke-width="2"/>
+  <!-- Leather Body Band -->
+  <rect x="57" y="92" width="206" height="62" fill="#1f3b2c" opacity="0.9"/>
+  <!-- Lens Barrel -->
+  <circle cx="152" cy="120" r="42" fill="#f3ede0" stroke="#221d18" stroke-width="2.5"/>
+  <circle cx="152" cy="120" r="34" fill="#9e7b3b" stroke="#221d18" stroke-width="2"/>
+  <circle cx="152" cy="120" r="27" fill="#2b4154" stroke="#221d18" stroke-width="2"/>
+  <!-- Scenic Horizon inside Lens -->
+  <path d="M128 128 Q142 112 156 122 T176 124 L176 142 Q152 150 128 142 Z" fill="#1f3b2c"/>
+  <circle cx="164" cy="108" r="6" fill="#e8b85b"/>
+  <!-- Corner Stars/Flourishes -->
+  <text x="20" y="185" font-family="Courier New, monospace" font-size="10" fill="#5b5044">ARCHIVAL PLATE • 35MM</text>
+</svg>

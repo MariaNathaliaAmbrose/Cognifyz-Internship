@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<!-- LEVEL 3 – TASK 2: Web Developer Internship Landing Page (Vintage Archival Scrapbook Theme) -->
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Web Developer Internship Opportunities at Cognifyz Technologies — Where Data Meets Intelligence." />
+  <title>Web Developer Internship | Cognifyz Technologies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Libre+Baskerville:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+  <script src="js/home.js" defer></script>
+</head>
+
+<body>
+
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <div class="portal-shell">
+    <!-- ========== LEFT ARCHIVAL SIDEBAR ========== -->
+    <aside class="archival-sidebar" id="archival-sidebar" aria-label="Internship field binder">
+      <a href="index.html" class="sidebar-brand">
+        <span class="wax-emblem" aria-hidden="true">C</span>
+        <span class="brand-title">
+          <strong>Cognifyz</strong>
+          <small>Where Data Meets Intelligence</small>
+        </span>
+      </a>
+
+      <div>
+        <div class="sidebar-section-label"><span>Binder Index</span><span>VOL. 2026</span></div>
+        <nav class="sidebar-nav" aria-label="Sidebar navigation">
+          <ul>
+            <li><a href="index.html" aria-current="page"><span>Overview &amp; Landing</span><span
+                  class="tab-num">01</span></a></li>
+            <li><a href="level1.html"><span>Level I • HTML &amp; JS</span><span class="tab-num">02</span></a></li>
+            <li><a href="level2.html"><span>Level II • UI &amp; Grid</span><span class="tab-num">03</span></a></li>
+            <li><a href="gallery.html"><span>Level III • Gallery</span><span class="tab-num">04</span></a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <figure class="sidebar-specimen">
+        <span class="tape-strip tape-center" aria-hidden="true"></span>
+        <img src="images/hero.png" alt="Cognifyz — Where Data Meets Intelligence crest" />
+        <figcaption>FIG. 00 — OFFICIAL CREST</figcaption>
+      </figure>
+
+      <div class="sidebar-ledger">
+        <div style="display:flex; justify-content:space-between; font-weight:700;">
+          <span>FIELD LEDGER</span>
+          <span id="sidebar-ledger-text">0 / 6 Tasks Logged</span>
+        </div>
+        <div class="ledger-bar">
+          <div class="ledger-fill" id="sidebar-ledger-fill"></div>
+        </div>
+        <a href="#overview" style="font-size:0.74rem;">Open task checklist →</a>
+      </div>
+
+      <div class="sidebar-stamp-box">
+        <div style="display:flex; align-items:center; gap:0.65rem; margin-bottom:0.5rem;">
+          <img src="images/botanical-seal.svg" alt="Archival botanical postage stamp"
+            style="width:54px; height:54px; flex-shrink:0;" />
+          <div>
+            <strong>Admissions Desk</strong>
+            <span class="cz-muted" style="font-family:var(--font-mono); font-size:0.74rem;">1-Month Remote Cohort</span>
+          </div>
+        </div>
+        <button type="button" class="cz-btn cz-btn-primary cz-btn-sm" style="width:100%;" data-open-apply>Apply
+          Now</button>
+      </div>
+    </aside>
+
+    <!-- ========== MAIN WORKSPACE ========== -->
+    <div class="portal-main">
+      <!-- Top Utility Bar with Live Search + Pure HTML/CSS Hamburger -->
+      <header class="site-header">
+        <div class="header-inner">
+          <button type="button" class="mobile-sidebar-btn" id="sidebar-open-btn" aria-expanded="false"
+            aria-controls="archival-sidebar">
+            ☰ Binder
+          </button>
+
+          <div class="search-box" role="search">
+            <div class="search-input-wrap">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input type="search" id="portal-search" class="search-input"
+                placeholder="Search tasks, Bootstrap, calculator, sunrise..." aria-label="Search internship portal"
+                autocomplete="off" />
+              <span class="search-kbd">/</span>
+            </div>
+            <div class="search-results" id="search-results" role="region" aria-label="Search results"></div>
+          </div>
+
+          <input type="checkbox" id="nav-check" class="nav-check" aria-hidden="true" />
+
+          <nav class="main-nav" aria-label="Top navigation">
+            <ul>
+              <li><a href="index.html" aria-current="page">Home</a></li>
+              <li><a href="level1.html">Level 1</a></li>
+              <li><a href="level2.html">Level 2</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+          </nav>
+
+          <div class="header-controls">
+            <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme">☾</button>
+            <label for="nav-check" class="nav-toggle" role="button" tabindex="0" aria-label="Toggle navigation menu"
+              aria-expanded="false">
+              <span></span><span></span><span></span>
+            </label>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <!-- ========== HERO SECTION (LEVEL 3 – TASK 2) ========== -->
+        <section class="hero">
+          <div class="cz-container hero-grid">
+            <div class="fade-in">
+              <span class="cz-eyebrow">Archive No. 2026 • Applications Open</span>
+              <div class="hero-tagline">COGNIFYZ TECHNOLOGIES — WHERE DATA MEETS INTELLIGENCE</div>
+              <h1>Web Developer Internship Opportunities at Cognifyz Technologies</h1>
+              <p class="cz-lead">
+                Step into a structured, remote-friendly <strong>1-month (4-week) internship</strong>
+                designed for aspiring front-end engineers. Craft semantic HTML/CSS layouts, interactive
+                JavaScript tools, responsive framework grids, and archival web interfaces with guided
+                code mentorship.
+              </p>
+
+              <div class="hero-meta">
+                <span>◷ Duration: 1 Month (4 Weeks)</span>
+                <span>⌖ Mode: Remote Worldwide</span>
+                <span>✦ Verified Completion Certificate</span>
+              </div>
+
+              <div class="hero-actions">
+                <button type="button" class="cz-btn cz-btn-primary" data-open-apply>Apply Now</button>
+                <a href="#overview" class="cz-btn cz-btn-outline">Learn More</a>
+                <a href="level1.html" class="cz-btn cz-btn-ghost">Open Level I →</a>
+              </div>
+            </div>
+
+            <!-- Scrapbook Specimen Board -->
+            <div class="scrapbook-board fade-in">
+              <span class="tape-strip tape-top-left" aria-hidden="true"></span>
+              <span class="tape-strip tape-top-right" aria-hidden="true"></span>
+
+              <figure class="polaroid-main">
+                <img src="images/hero.png" alt="Cognifyz — Where Data Meets Intelligence" />
+                <figcaption class="polaroid-caption">
+                  <span>PLATE 00 // COGNIFYZ TECHNOLOGIES</span>
+                  <span>EST. 2026</span>
+                </figcaption>
+              </figure>
+
+              <div class="mini-polaroids">
+                <a href="gallery.html#enlarge-sunrise" class="mini-polaroid">
+                  <img src="images/sunrise.png" alt="Sunrise peaks specimen" />
+                  <span>FIG. A — SUNRISE</span>
+                </a>
+                <a href="gallery.html#enlarge-forest" class="mini-polaroid">
+                  <img src="images/forest.png" alt="Forest foliage specimen" />
+                  <span>FIG. B — FOREST</span>
+                </a>
+                <a href="gallery.html#enlarge-star" class="mini-polaroid">
+                  <img src="images/star.png" alt="Night sky specimen" />
+                  <span>FIG. C — STARRY</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========== POSTAGE STAMP STATS BAR ========== -->
+        <section class="stats-bar" aria-label="Program details">
+          <div class="cz-container stats-grid">
+            <div class="stamp-stat">
+              <div class="stat-num">4 Weeks</div>
+              <div class="stat-label">PROGRAM DURATION</div>
+            </div>
+            <div class="stamp-stat">
+              <div class="stat-num">3 Levels</div>
+              <div class="stat-label">PROGRESSIVE TRACKS</div>
+            </div>
+            <div class="stamp-stat">
+              <div class="stat-num">6 Tasks</div>
+              <div class="stat-label">PORTFOLIO BUILDS</div>
+            </div>
+            <div class="stamp-stat">
+              <div class="stat-num">100% Remote</div>
+              <div class="stat-label">FLEXIBLE COHORT</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========== PROGRAM OVERVIEW & INTERACTIVE ROADMAP ========== -->
+        <section class="cz-section" id="overview">
+          <div class="cz-container">
+            <div class="cz-section-header">
+              <span class="cz-eyebrow">Folio I • Curriculum</span>
+              <h2>Brief Introduction &amp; Program Structure</h2>
+              <p class="cz-lead">
+                Over four structured weeks, interns progress from hand-written HTML, CSS, and
+                JavaScript fundamentals to responsive UI frameworks and custom visual galleries.
+              </p>
+            </div>
+
+            <div class="tabs-bar" role="tablist" aria-label="Internship levels">
+              <button class="tab-btn active" role="tab" aria-selected="true" data-tab="lvl1">Level I: HTML, CSS &amp;
+                JS</button>
+              <button class="tab-btn" role="tab" aria-selected="false" data-tab="lvl2">Level II: Frameworks &amp;
+                Responsive</button>
+              <button class="tab-btn" role="tab" aria-selected="false" data-tab="lvl3">Level III: Gallery &amp;
+                Landing</button>
+            </div>
+
+            <div class="roadmap-card">
+              <div>
+                <div class="tab-panel active" id="tab-lvl1">
+                  <span class="cz-eyebrow">Weeks 1–2 • Foundations</span>
+                  <h3>Level I: Semantic Web &amp; JavaScript</h3>
+                  <p class="cz-muted">
+                    Create a structured webpage with headings, paragraphs, imagery, a single-input
+                    form, and a three-link navigation menu. Follow up with a color-changing button,
+                    time-based greeting alert, and two-number addition calculator.
+                  </p>
+                  <a href="level1.html" class="cz-btn cz-btn-primary cz-btn-sm">Inspect Level I Folio →</a>
+                </div>
+
+                <div class="tab-panel" id="tab-lvl2">
+                  <span class="cz-eyebrow">Weeks 2–3 • Responsive Systems</span>
+                  <h3>Level II: Frameworks &amp; Media Queries</h3>
+                  <p class="cz-muted">
+                    Implement UIkit responsive card components and Bootstrap 5 responsive grid layouts,
+                    then adapt interfaces across breakpoints using CSS media queries and a pure
+                    HTML/CSS mobile hamburger menu.
+                  </p>
+                  <a href="level2.html" class="cz-btn cz-btn-primary cz-btn-sm">Inspect Level II Folio →</a>
+                </div>
+
+                <div class="tab-panel" id="tab-lvl3">
+                  <span class="cz-eyebrow">Weeks 3–4 • Capstone</span>
+                  <h3>Level III: Image Gallery &amp; Landing Page</h3>
+                  <p class="cz-muted">
+                    Build a CSS click-to-enlarge thumbnail gallery and an automatic HTML &amp; CSS
+                    slideshow, culminating in this complete Cognifyz internship landing page.
+                  </p>
+                  <a href="gallery.html" class="cz-btn cz-btn-primary cz-btn-sm">Inspect Level III Gallery →</a>
+                </div>
+              </div>
+
+              <div class="progress-wrap">
+                <div
+                  style="display:flex; justify-content:space-between; align-items:center; font-family:var(--font-mono); font-size:0.84rem;">
+                  <strong>INTERNSHIP TASK LOG</strong>
+                  <span id="tracker-percent" style="font-weight:700; color:var(--oxblood);">0%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" id="tracker-bar"></div>
+                </div>
+                <div class="task-checklist" id="task-checklist">
+                  <label class="task-check-item"><input type="checkbox" data-task="l1t1" /><span>L1 T1: HTML/CSS Page,
+                      Form &amp; 3-Link Nav</span></label>
+                  <label class="task-check-item"><input type="checkbox" data-task="l1t2" /><span>L1 T2: Color Button,
+                      Time Alert &amp; Calculator</span></label>
+                  <label class="task-check-item"><input type="checkbox" data-task="l2t1" /><span>L2 T1: UIkit Card &amp;
+                      Bootstrap Grid</span></label>
+                  <label class="task-check-item"><input type="checkbox" data-task="l2t2" /><span>L2 T2: Media Queries
+                      &amp; CSS Hamburger</span></label>
+                  <label class="task-check-item"><input type="checkbox" data-task="l3t1" /><span>L3 T1: CSS Enlarge
+                      Gallery &amp; Slideshow</span></label>
+                  <label class="task-check-item"><input type="checkbox" data-task="l3t2" /><span>L3 T2: Cognifyz
+                      Internship Landing Page</span></label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========== HIGHLIGHTS / BENEFITS ========== -->
+        <section class="cz-section cz-section-alt" id="benefits">
+          <div class="cz-container">
+            <div class="cz-section-header">
+              <span class="cz-eyebrow">Folio II • Program Highlights</span>
+              <h2>Benefits of the Internship</h2>
+              <p class="cz-muted">Practical engineering habits paired with attentive mentorship.</p>
+            </div>
+
+            <div class="cz-card-grid three">
+              <article class="cz-card">
+                <span class="cz-card-icon">PLATE 01 // PRACTICE</span>
+                <h3>Real-World Experience</h3>
+                <p class="cz-muted">Build working modules, responsive layouts, and interactive components modeled on
+                  real client deliverables.</p>
+              </article>
+              <article class="cz-card">
+                <span class="cz-card-icon">PLATE 02 // GUIDANCE</span>
+                <h3>Engineer Mentorship</h3>
+                <p class="cz-muted">Receive structured feedback on code cleanliness, responsive behavior, and UI polish
+                  at every milestone.</p>
+              </article>
+              <article class="cz-card">
+                <span class="cz-card-icon">PLATE 03 // GROWTH</span>
+                <h3>Progressive Mastery</h3>
+                <p class="cz-muted">Advance from foundational markup to CSS frameworks and pure-CSS visual manipulation
+                  without overwhelm.</p>
+              </article>
+              <article class="cz-card">
+                <span class="cz-card-icon">PLATE 04 // CREDENTIAL</span>
+                <h3>Completion Certificate</h3>
+                <p class="cz-muted">Earn an official Cognifyz Technologies certificate recognizing your completed
+                  front-end work.</p>
+              </article>
+              <article class="cz-card">
+                <span class="cz-card-icon">PLATE 05 // FLEXIBLE</span>
+                <h3>Remote Schedule</h3>
+                <p class="cz-muted">Work from anywhere on a flexible weekly rhythm compatible with university
+                  coursework.</p>
+              </article>
+              <article class="cz-card">
+                <span class="cz-card-icon">PLATE 06 // ARCHIVE</span>
+                <h3>Portfolio-Ready Output</h3>
+                <p class="cz-muted">Graduate with a multi-page, deployed project ready for GitHub and technical
+                  interviews.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========== QUALIFICATIONS & TECH STACK ========== -->
+        <section class="cz-section" id="qualifications">
+          <div class="cz-container cz-two-col">
+            <div>
+              <span class="cz-eyebrow">Folio III • Qualifications</span>
+              <h2>Desired Skills &amp; Technologies</h2>
+              <p class="cz-muted">
+                Strong curiosity and fundamental web literacy matter far more than years of experience.
+              </p>
+              <ul class="check-list">
+                <li>Pursuing or recently completed a degree in CS, IT, Engineering, or related field</li>
+                <li>Solid grasp of HTML5 semantic elements, CSS3 styling, and core JavaScript</li>
+                <li>Familiarity with responsive breakpoints and browser developer tools</li>
+                <li>Working knowledge of Git, GitHub, and a modern code editor such as VS Code</li>
+                <li>Clear written communication and careful attention to layout detail</li>
+              </ul>
+            </div>
+
+            <div class="cz-card">
+              <div
+                style="display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:0.8rem;">
+                <h3 style="margin:0;">Tech Specimen Index</h3>
+                <img src="images/botanical-seal.svg" alt="Archival seal" style="width:46px; height:46px;" />
+              </div>
+              <p class="cz-muted" style="font-size:0.9rem;">Select any skill tag to inspect its role in the curriculum:
+              </p>
+              <div class="skill-tags" id="skill-tags">
+                <button type="button" class="skill-tag selected"
+                  data-desc="Semantic landmarks, accessible forms, dialogs, and structured multi-page markup (Levels I–III).">HTML5</button>
+                <button type="button" class="skill-tag"
+                  data-desc="CSS Grid, Flexbox, media queries, keyframe slideshows, and :target enlargement lightboxes.">CSS3</button>
+                <button type="button" class="skill-tag"
+                  data-desc="DOM events, dynamic color controls, time-aware alerts, arithmetic tools, and live search indexing.">JavaScript</button>
+                <button type="button" class="skill-tag"
+                  data-desc="Responsive 12-column grid layouts with .row and .col-* breakpoints in Level II.">Bootstrap
+                  5</button>
+                <button type="button" class="skill-tag"
+                  data-desc="Clean responsive image-and-text card components using uk-card and uk-grid in Level II.">UIkit
+                  3</button>
+                <button type="button" class="skill-tag"
+                  data-desc="Mobile-first media queries and pure HTML+CSS checkbox hamburger navigation.">Responsive
+                  UI</button>
+                <button type="button" class="skill-tag"
+                  data-desc="Version control, clean commits, and publishing your internship archive.">Git &amp;
+                  GitHub</button>
+              </div>
+              <div class="skill-detail-box" id="skill-detail">
+                Semantic landmarks, accessible forms, dialogs, and structured multi-page markup (Levels I–III).
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========== FAQ ========== -->
+        <section class="cz-section cz-section-alt" id="faq">
+          <div class="cz-container">
+            <div class="cz-section-header">
+              <span class="cz-eyebrow">Folio IV • Notes</span>
+              <h2>Frequently Asked Questions</h2>
+            </div>
+
+            <div class="faq-list">
+              <details class="faq-item" open>
+                <summary>How long does the Cognifyz Web Developer Internship run?</summary>
+                <div class="faq-body">
+                  The internship runs for 1 month (4 weeks) across three progressive task levels.
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary>Do I need framework experience before starting?</summary>
+                <div class="faq-body">
+                  No—Level I begins with pure HTML, CSS, and JavaScript before introducing UIkit and Bootstrap in Level
+                  II.
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary>Who do I contact for application inquiries?</summary>
+                <div class="faq-body">
+                  Email <a href="mailto:info@cognifyz.com">info@cognifyz.com</a> or click "Apply Now" to submit your
+                  details.
+                </div>
+              </details>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========== CTA BANNER ========== -->
+        <section class="cta-banner" id="apply">
+          <div class="cz-container cz-center">
+            <h2>Ready to Begin Your Cognifyz Internship?</h2>
+            <p>
+              Submit your application for the Web Developer Internship cohort or explore the live
+              Level I, II, and III deliverables.
+            </p>
+            <div class="cta-actions">
+              <button type="button" class="cz-btn cz-btn-light" data-open-apply>Apply Now</button>
+              <a href="level1.html" class="cz-btn cz-btn-outline"
+                style="border-color:#f6efe0; color:#f6efe0 !important;">Learn More</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- ========== FOOTER WITH CONTACT INFORMATION ========== -->
+      <footer class="site-footer">
+        <div class="cz-container footer-grid">
+          <div>
+            <h3>Cognifyz Technologies</h3>
+            <p style="font-size:0.9rem;">
+              <strong>Where Data Meets Intelligence.</strong><br />
+              Archival showcase for the Web Developer Internship program.
+            </p>
+          </div>
+          <div>
+            <h3>Contact Inquiries</h3>
+            <address>
+              Email: <a href="mailto:info@cognifyz.com">info@cognifyz.com</a><br />
+              Website: <a href="https://www.cognifyz.com" target="_blank" rel="noopener">www.cognifyz.com</a><br />
+              Location: Nagpur, Maharashtra, India (Remote)
+            </address>
+            <button type="button" class="copy-email-btn" data-copy-email="info@cognifyz.com">Copy Email</button>
+          </div>
+          <div>
+            <h3>Folios</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Landing Page (Level 3 T2)</a></li>
+              <li><a href="level1.html">Level 1 — HTML/CSS &amp; JS</a></li>
+              <li><a href="level2.html">Level 2 — UIkit, Bootstrap &amp; Responsive</a></li>
+              <li><a href="gallery.html">Level 3 — Gallery &amp; Slideshow</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="cz-container footer-bottom">
+          <span>&copy; <span id="year">2026</span> Cognifyz Technologies • Field Archive.</span>
+          <span>Where Data Meets Intelligence</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ========== APPLICATION MODAL ========== -->
+  <dialog class="cz-modal" id="apply-modal" aria-labelledby="apply-modal-title">
+    <div class="modal-head">
+      <h3 id="apply-modal-title">Internship Application — Cognifyz</h3>
+      <button type="button" class="modal-close" id="apply-close" aria-label="Close">&times;</button>
+    </div>
+    <div class="modal-body">
+      <form id="apply-form" novalidate>
+        <label class="cz-label" for="app-name">Full Name</label>
+        <input class="cz-input" type="text" id="app-name" placeholder="e.g. Maria Nathalia" required />
+
+        <label class="cz-label" for="app-email">Email Address</label>
+        <input class="cz-input" type="email" id="app-email" placeholder="you@example.com" required />
+
+        <label class="cz-label" for="app-level">Preferred Track</label>
+        <select class="cz-select" id="app-level">
+          <option value="Full 3-Level Track">Full 3-Level Web Developer Track</option>
+          <option value="Level 1 Fundamentals">Level 1 — HTML, CSS &amp; JavaScript</option>
+          <option value="Level 2 Frameworks">Level 2 — Frameworks &amp; Responsive</option>
+          <option value="Level 3 Capstone">Level 3 — Gallery &amp; Landing Page</option>
+        </select>
+
+        <label class="cz-label" for="app-github">GitHub / Portfolio URL (Optional)</label>
+        <input class="cz-input" type="url" id="app-github" placeholder="https://github.com/username" />
+
+        <p id="apply-status" class="cz-message" role="status" aria-live="polite"></p>
+
+        <div style="display:flex; gap:0.7rem; margin-top:1.1rem; flex-wrap:wrap;">
+          <button type="submit" class="cz-btn cz-btn-primary">Submit Application</button>
+          <a href="mailto:info@cognifyz.com?subject=Web%20Developer%20Internship%20Application"
+            class="cz-btn cz-btn-ghost">Email Directly</a>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+
+</html>

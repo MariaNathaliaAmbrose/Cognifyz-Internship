@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<!-- LEVEL 1 – TASK 1 (HTML/CSS) and TASK 2 (JavaScript) -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Level 1 – HTML, CSS &amp; JS | Cognifyz Internship</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Libre+Baskerville:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+  <script src="js/level1.js" defer></script>
+</head>
+<body>
+
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <div class="portal-shell">
+    <!-- ========== LEFT ARCHIVAL SIDEBAR ========== -->
+    <aside class="archival-sidebar" id="archival-sidebar" aria-label="Internship field binder">
+      <a href="index.html" class="sidebar-brand">
+        <span class="wax-emblem" aria-hidden="true">C</span>
+        <span class="brand-title">
+          <strong>Cognifyz</strong>
+          <small>Where Data Meets Intelligence</small>
+        </span>
+      </a>
+
+      <div>
+        <div class="sidebar-section-label"><span>Binder Index</span><span>VOL. 2026</span></div>
+        <nav class="sidebar-nav" aria-label="Sidebar navigation">
+          <ul>
+            <li><a href="index.html"><span>Overview &amp; Landing</span><span class="tab-num">01</span></a></li>
+            <li><a href="level1.html" aria-current="page"><span>Level I • HTML &amp; JS</span><span class="tab-num">02</span></a></li>
+            <li><a href="level2.html"><span>Level II • UI &amp; Grid</span><span class="tab-num">03</span></a></li>
+            <li><a href="gallery.html"><span>Level III • Gallery</span><span class="tab-num">04</span></a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <figure class="sidebar-specimen">
+        <span class="tape-strip tape-center" aria-hidden="true"></span>
+        <img src="images/hero.png" alt="Cognifyz — Where Data Meets Intelligence" />
+        <figcaption>FOLIO I — CORE FOUNDATIONS</figcaption>
+      </figure>
+
+      <div class="sidebar-ledger">
+        <div style="display:flex; justify-content:space-between; font-weight:700;">
+          <span>FIELD LEDGER</span>
+          <span id="sidebar-ledger-text">0 / 6 Tasks Logged</span>
+        </div>
+        <div class="ledger-bar"><div class="ledger-fill" id="sidebar-ledger-fill"></div></div>
+        <a href="index.html#overview" style="font-size:0.74rem;">Update checklist →</a>
+      </div>
+
+      <div class="sidebar-stamp-box">
+        <strong>Jump to Section</strong>
+        <div style="display:grid; gap:0.35rem; margin-top:0.45rem; font-family:var(--font-mono); font-size:0.76rem;">
+          <a href="#task1">• Task 1: HTML/CSS &amp; Form</a>
+          <a href="#task2">• Task 2: JS Playground</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ========== MAIN WORKSPACE ========== -->
+    <div class="portal-main">
+      <header class="site-header">
+        <div class="header-inner">
+          <button type="button" class="mobile-sidebar-btn" id="sidebar-open-btn" aria-expanded="false" aria-controls="archival-sidebar">
+            ☰ Binder
+          </button>
+
+          <div class="search-box" role="search">
+            <div class="search-input-wrap">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input type="search" id="portal-search" class="search-input" placeholder="Search tasks, Bootstrap, calculator, sunrise..." aria-label="Search internship portal" autocomplete="off" />
+              <span class="search-kbd">/</span>
+            </div>
+            <div class="search-results" id="search-results" role="region" aria-label="Search results"></div>
+          </div>
+
+          <input type="checkbox" id="nav-check" class="nav-check" aria-hidden="true" />
+
+          <nav class="main-nav" aria-label="Top navigation">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="level1.html" aria-current="page">Level 1</a></li>
+              <li><a href="level2.html">Level 2</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+          </nav>
+
+          <div class="header-controls">
+            <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme">☾</button>
+            <label for="nav-check" class="nav-toggle" role="button" tabindex="0" aria-label="Toggle navigation menu" aria-expanded="false">
+              <span></span><span></span><span></span>
+            </label>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <!-- ===== LEVEL 1 TASK 1 ===== -->
+        <section class="cz-section" id="task1">
+          <div class="cz-container">
+            <!-- Simple 3-Link Navigation Menu using HTML & CSS -->
+            <div class="simple-nav-demo">
+              <div>
+                <span class="cz-eyebrow" style="margin-bottom:0;">Level 1 • Task 1</span>
+                <strong style="margin-left:0.6rem; font-family:var(--font-mono); font-size:0.86rem;">Simple 3-Link HTML/CSS Navigation Menu</strong>
+              </div>
+              <nav class="simple-nav-links" aria-label="Simple three-link navigation">
+                <a href="#task1">Overview</a>
+                <a href="#subscribe-form">Basic Form</a>
+                <a href="#task2">JS Playground</a>
+              </nav>
+            </div>
+
+            <div class="cz-two-col">
+              <div>
+                <h1>Welcome to My Cognifyz Web Development Journey</h1>
+                <p class="cz-lead">
+                  This folio demonstrates <strong>Level 1 – Task 1</strong>: a semantic webpage with
+                  a heading, paragraph, and image, a single-input form with a submit button, and
+                  a three-link navigation menu crafted in HTML and CSS.
+                </p>
+
+                <form id="subscribe-form" class="cz-form" novalidate>
+                  <label class="cz-label" for="name-input">Single-Input Form (Enter Your Name)</label>
+                  <div class="form-row">
+                    <input class="cz-input" type="text" id="name-input" name="name" placeholder="Type your name..." required />
+                    <button type="submit" class="cz-btn cz-btn-primary">Submit</button>
+                  </div>
+                  <p id="form-message" class="cz-message" role="status" aria-live="polite"></p>
+                </form>
+              </div>
+
+              <figure class="cz-figure">
+                <span class="tape-strip tape-top-left" aria-hidden="true"></span>
+                <span class="tape-strip tape-top-right" aria-hidden="true"></span>
+                <img src="images/hero.png" alt="Cognifyz — Where Data Meets Intelligence" />
+                <figcaption>PLATE 01 // COGNIFYZ TECHNOLOGIES (LEVEL 1 TASK 1 IMAGE)</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== LEVEL 1 TASK 2 ===== -->
+        <section class="cz-section cz-section-alt" id="task2">
+          <div class="cz-container">
+            <div class="cz-section-header">
+              <span class="cz-eyebrow">Level 1 • Task 2</span>
+              <h2>JavaScript Interactive Instruments</h2>
+              <p class="cz-muted">
+                Color-changing ink button, time-aware greeting alert box, and two-number addition calculator.
+              </p>
+            </div>
+
+            <div class="cz-card-grid three">
+              <!-- 1. Colour-changing button -->
+              <article class="cz-card">
+                <span class="cz-card-icon">INSTRUMENT 01</span>
+                <h3>Color-Changing Button</h3>
+                <p class="cz-muted">Click to cycle through archival ink tones via JavaScript.</p>
+                <div class="color-preview-swatch" id="color-swatch">
+                  <span>Active Ink</span>
+                  <span id="color-hex">#1F3B2C</span>
+                </div>
+                <div style="display:flex; gap:0.55rem; flex-wrap:wrap;">
+                  <button id="color-btn" type="button" class="cz-btn cz-btn-primary">Change Color</button>
+                  <button id="color-random-btn" type="button" class="cz-btn cz-btn-ghost cz-btn-sm">Random HEX</button>
+                </div>
+              </article>
+
+              <!-- 2. Time-based greeting alert -->
+              <article class="cz-card">
+                <span class="cz-card-icon">INSTRUMENT 02</span>
+                <h3>Time-Based Greeting Alert</h3>
+                <p class="cz-muted">Reads current clock hours and opens a JavaScript <code>alert()</code>.</p>
+                <div class="live-clock-pill" id="live-clock">--:--:--</div>
+                <p id="greeting-text" class="cz-muted" style="min-height:2.4rem;">Press below to trigger the greeting alert.</p>
+                <button id="greet-btn" type="button" class="cz-btn cz-btn-accent">Show Greeting Alert</button>
+              </article>
+
+              <!-- 3. Sum calculator -->
+              <article class="cz-card">
+                <span class="cz-card-icon">INSTRUMENT 03</span>
+                <h3>Two-Number Addition</h3>
+                <p class="cz-muted">Adds two numbers and logs recent sums below.</p>
+                <form id="calc-form" novalidate>
+                  <label class="cz-label" for="num1">First Number</label>
+                  <input class="cz-input" type="number" id="num1" step="any" placeholder="e.g. 24" required />
+                  <label class="cz-label" for="num2">Second Number</label>
+                  <input class="cz-input" type="number" id="num2" step="any" placeholder="e.g. 18" required />
+                  <div style="display:flex; gap:0.55rem; margin-top:0.95rem;">
+                    <button type="submit" class="cz-btn cz-btn-primary">Add Numbers</button>
+                    <button type="button" id="calc-clear" class="cz-btn cz-btn-ghost cz-btn-sm">Clear</button>
+                  </div>
+                </form>
+                <p id="calc-result" class="cz-result" role="status" aria-live="polite"></p>
+                <ul id="calc-history" class="calc-history" aria-label="Recent calculations"></ul>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="cz-container footer-grid">
+          <div>
+            <h3>Cognifyz Technologies</h3>
+            <p style="font-size:0.9rem;"><strong>Where Data Meets Intelligence.</strong><br />Level 1 HTML, CSS &amp; JS Folio.</p>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <address>
+              Email: <a href="mailto:info@cognifyz.com">info@cognifyz.com</a><br />
+              Website: <a href="https://www.cognifyz.com" target="_blank" rel="noopener">www.cognifyz.com</a>
+            </address>
+            <button type="button" class="copy-email-btn" data-copy-email="info@cognifyz.com">Copy Email</button>
+          </div>
+          <div>
+            <h3>Navigate</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Landing Page</a></li>
+              <li><a href="level1.html">Level 1</a></li>
+              <li><a href="level2.html">Level 2 →</a></li>
+              <li><a href="gallery.html">Level 3 Gallery</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="cz-container footer-bottom">
+          <span>&copy; <span id="year">2026</span> Cognifyz Technologies • Field Archive.</span>
+          <span>Level 1 — Task 1 &amp; Task 2</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
